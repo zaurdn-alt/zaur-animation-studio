@@ -2,6 +2,8 @@
 
 **Independent animation product in development · early prototype.**
 
+[Visit the public development showcase](https://zaur-animation-studio.matteamber256.chatgpt.site).
+
 We are developing a reusable production system for original illustrated 2.5D short films. The goal is to help independent storytellers and small studios turn structured stories into editable scenes, with persistent characters, dimensional environments, directed camera work and synchronized dialogue.
 
 ## Product direction
